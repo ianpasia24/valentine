@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef5);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #d6336c;
+      margin-bottom: 20px;
+    }
+
+    button {
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #f1f1f1;
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Replace image.jpg with your photo -->
+    <img src="https://via.placeholder.com/300x180.png?text=Us+%F0%9F%92%95" alt="Photo">
+
+    <h2>Will you be my Valentine? 💖</h2>
+
+    <button id="yes" onclick="yesClicked()">Yes 💘</button>
+    <button id="no" onmouseover="moveNo()">No 🙈</button>
+  </div>
+
+  <script>
+    function moveNo() {
+      const noBtn = document.getElementById("no");
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          height:100vh;
+          display:flex;
+          align-items:center;
+          justify-content:center;
+          flex-direction:column;
+          background:linear-gradient(135deg,#ffccd5,#ffe5ec);
+          font-family:Arial;
+        ">
+          <h1 style="color:#d6336c;">Yay! 💖🥰</h1>
+          <p>You just made me the happiest person.</p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
